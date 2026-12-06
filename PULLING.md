@@ -73,6 +73,19 @@ Then pull (see above), and afterwards:
    ```
 9. **Log out and back in** so the new `uwsm/env` takes effect.
 
+## One-time: switch to Luciole
+
+The dotfiles now use Luciole as the file manager (Super+E, default for folders,
+Open/Save dialogs). On a machine that still has Nautilus, run once after pulling:
+
+```sh
+~/.dotfiles/install-luciole.sh
+```
+
+It installs Luciole, links `~/.config/xdg-desktop-portal` to the dotfiles,
+sets the folder default, removes Nautilus (unless a package requires it) and
+reloads the portal and Hyprland. Log out and back in afterwards.
+
 ## Adding a new machine
 
 1. `cat /etc/hostname`

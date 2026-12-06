@@ -1,5 +1,5 @@
 [Default Applications]
-inode/directory=org.gnome.Nautilus.desktop
+inode/directory=dev.noctalia.luciole.desktop
 x-scheme-handler/mailto=chromium.desktop
 text/plain=micro.desktop
 application/json=micro.desktop

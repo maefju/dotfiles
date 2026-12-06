@@ -69,7 +69,7 @@ hl.window_rule({ match = { class = "^(.*satty.*)$", title = "^(Satty)$" }, min_s
 hl.window_rule({ match = { class = "^(dev\\.)?(noctalia\\.Noctalia(\\.Settings)?)$" }, float = true, size = { "monitor_w*0.70", "monitor_h*0.70" } })
 hl.window_rule({
     match = {
-        class = "^(org\\.gnome\\.Nautilus)$",
+        class = "^(dev\\.noctalia\\.luciole)$",
         title =
         "negative:^(Moving.*|Create New.*|Extract.*|Compress.*|Copying.*|Progress.*|Configure.*|Properties.*|Choose\\sApplication.*)$",
     },

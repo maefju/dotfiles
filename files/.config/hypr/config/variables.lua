@@ -1,7 +1,7 @@
 -- Hyprland default apps
 
 TERMINAL        = "kitty"
-FILE_MANAGER    = "nautilus"
+FILE_MANAGER    = "luciole"
 BROWSER         = "chromium"
 EDITOR          = "gnome-text-editor --new-window"
 CALCULATOR      = "gnome-calculator"
