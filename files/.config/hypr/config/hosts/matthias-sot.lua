@@ -8,7 +8,7 @@ MONITOR3        = "eDP-1"
 PRIMARY_MONITOR = MONITOR1
 
 -- Main monitor — ASUS PG27UCDM
-hl.monitor({ output = "DP-1", mode = "3840x2160@240", position = "0x0", scale = 1.666667, vrr = 2 })
+hl.monitor({ output = "DP-1", mode = "3840x2160@240", position = "0x0", scale = 1.666667, vrr = 2, bitdepth = 10 })
 -- Secondary monitor
 hl.monitor({ output = "HDMI-A-1", mode = "preferred", position = "auto-right", scale = 1 })
 -- Internal panel
@@ -18,6 +18,9 @@ hl.config({
     cursor = {
         no_hardware_cursors = true,
         use_cpu_buffer = 2,
+    },
+    render = {
+        cm_auto_hdr = 0, -- don't switch DP-1 to HDR when a window goes fullscreen
     },
 })
 

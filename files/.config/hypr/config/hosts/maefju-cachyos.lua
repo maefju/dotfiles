@@ -11,7 +11,7 @@ MONITOR3        = connected[3] or ""
 PRIMARY_MONITOR = MONITOR1
 
 -- Main monitor — ASUS PG27UCDM
-hl.monitor({ output = "DP-1", mode = "3840x2160@240", position = "0x0", scale = 1.666667, vrr = 2 })
+hl.monitor({ output = "DP-1", mode = "3840x2160@240", position = "0x0", scale = 1.666667, vrr = 2, bitdepth = 10 })
 -- LG 4K 120Hz (HDMI 2.1)
 hl.monitor({ output = "HDMI-A-1", mode = "3840x2160@120", position = "auto", scale = 1.666667, vrr = 2 })
 hl.monitor({ output = "HDMI-A-2", mode = "3840x2160@120", position = "auto", scale = 1.666667, vrr = 2 })
