@@ -1,5 +1,8 @@
 {
   "performance": {
     "disableGpu": false
+  },
+  "idleDetection": {
+    "timeout": 7200
   }
 }
