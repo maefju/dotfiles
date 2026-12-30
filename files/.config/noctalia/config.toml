@@ -52,7 +52,7 @@ widget_order = [ "lockscreen-login-box@DP-2", "lockscreen-login-box@DP-1" ]
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -77,7 +77,7 @@ widget_order = [ "lockscreen-login-box@DP-2", "lockscreen-login-box@DP-1" ]
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -213,7 +213,8 @@ color = "error"
 type = "spacer"
 
 [widget.sysmon_2]
-visualization = "text"
+visualization = "none"
+show_value = true
 glyph = "gpu-usage"
 stat = "gpu_temp"
 type = "sysmon"
@@ -224,7 +225,8 @@ stat = "ram_used"
 type = "sysmon"
 
 [widget.temp]
-display = "text"
+visualization = "none"
+show_value = true
 
 [widget.tray]
 capsule = true
